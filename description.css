@@ -1,0 +1,89 @@
+.hero-text-section * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero-text-section {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: #ffffff;
+  padding: 80px 20px;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #1a1a1a;
+  letter-spacing: -0.02em;
+}
+
+.ampersand {
+  font-style: italic;
+  color: #2d5016;
+}
+
+.hero-description {
+  padding-top: 20px;
+}
+
+.hero-description p {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #6b7280;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .hero-text-section {
+    padding: 60px 20px;
+  }
+
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: left;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-description {
+    padding-top: 0;
+  }
+
+  .hero-description p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-text-section {
+    padding: 40px 16px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-content {
+    gap: 30px;
+  }
+}

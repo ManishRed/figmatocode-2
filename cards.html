@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: rgba(255, 255, 255, 0.95);
+            color: #2d3748;
+            margin: 0;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+
+        .gallery-container {
+            display: grid;
+            gap: 1.5rem;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        @media (min-width: 768px) {
+            .gallery-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .gallery-container {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            .card-text-group {
+                align-self: flex-start;
+            }
+        }
+
+        .card {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            margin-bottom: 50px;
+        }
+
+        .card-image {
+            width: 100%;
+            height: 100%;
+            display: block;
+            border-radius: 1.5rem;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .card-image:hover {
+            transform: scale(1.05);
+        }
+
+        .card-label {
+            position: absolute;
+            bottom: 1rem;
+            left: 1rem;
+            color: white;
+            font-size: 1.125rem;
+            font-weight: 700;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        .card-text-group {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        
+        .card-text-group .heading-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .card-text-group h2 {
+            font-size: 1.875rem;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .card-text-group .arrow-icon {
+            padding: 0.5rem;
+            border-radius: 9999px;
+            background-color: #10b981;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            cursor: pointer;
+        }
+        
+        .card-text-group .arrow-icon svg {
+            width: 1.5rem;
+            height: 1.5rem;
+        }
+
+        .card-text-group .card-image-sub {
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            width: 100%;
+            overflow: hidden;
+        }
+        
+        .card-text-group .card-image-sub img {
+            width: 100%;
+            height: auto;
+            border-radius: 1.5rem;
+            transition: transform 0.3s ease-in-out;
+        }
+        
+        .card-text-group .card-image-sub img:hover {
+            transform: scale(1.05);
+        }
+
+        .sub-label {
+            text-align: center;
+            font-size: 1.125rem;
+            font-weight: 700;
+            margin-top: 1rem;
+        }
+
+        .navigation-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .nav-button {
+            padding: 0.75rem;
+            border: none;
+            border-radius: 9999px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            cursor: pointer;
+            transition: background-color 0.3s ease-in-out;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav-button svg {
+            width: 1.5rem;
+            height: 1.5rem;
+        }
+
+        .nav-button.left {
+            background-color: #cbd5e0;
+        }
+        .nav-button.left:hover {
+            background-color: #a0aec0;
+        }
+
+        .nav-button.right {
+            background-color: #1a202c;
+        }
+        .nav-button.right:hover {
+            background-color: #4a5568;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="gallery-container">
+
+        <div class="card">
+            <img src="images/c1.png" alt="Organic Farm" class="card-image">
+            <div class="card-label">Organic Farm</div>
+        </div>
+
+        <div class="card-text-group">
+            <div class="heading-wrapper">
+                <h2>Get Started Now</h2>
+                <div class="arrow-icon">
+                    <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.9567 12L7.95674 6.8125C7.75908 6.60461 7.75908 6.26941 7.95674 6.06152C8.15439 5.85363 8.47545 5.85363 8.6731 6.06152L14.6731 12.0615C14.8708 12.2694 14.8708 12.6046 14.6731 12.8125L8.6731 18.8125C8.47545 19.0204 8.15439 19.0204 7.95674 18.8125C7.75908 18.6046 7.75908 18.2694 7.95674 18.0615L12.9567 12Z"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="card-image-sub">
+                <img src="images/c2.png" alt="Organic Fertilizer">
+            </div>
+            <div class="sub-label">Organic Fertilizer</div>
+        </div>
+
+        <div class="card">
+            <img src="images/c3.png" alt="Technology Irrigation" class="card-image">
+            <div class="card-label">Technology Irrigation</div>
+        </div>
+
+        <div class="card">
+            <img src="images/c4.png" alt="Agricultural Monitoring" class="card-image">
+            <div class="card-label">Agricultural Monitoring</div>
+        </div>
+    </div>
+
+    <div class="navigation-buttons">
+        <button class="nav-button left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#4a5568" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15 19l-7-7 7-7"/>
+            </svg>
+        </button>
+        <button class="nav-button right">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 5l7 7-7 7"/>
+            </svg>
+        </button>
+        
+    </div>
+   
+
+</body>
+</html>

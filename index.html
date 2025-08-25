@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      padding:0% ;
+    }
+  </style>
+</head>
+<body>
+  <div id="header"></div>
+  <div id="intro"></div>
+  <div id="cards"></div>
+  <div id="description"></div>
+  <div id="cards2"></div>
+
+
+  <div id="contactform"></div> 
+  <div id="footer"></div> 
+
+  <script>
+    fetch("header.html")
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById("header").innerHTML = data;
+      })
+      .catch(err => console.error("Error loading header.html:", err));
+
+    fetch("intro.html")
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById("intro").innerHTML = data;
+      })
+      .catch(err => console.error("Error loading body.html:", err));
+
+    fetch("cards.html")
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById("cards").innerHTML = data;
+      })
+      .catch(err => console.error("Error loading body.html:", err));  
+    
+    fetch("description.html")
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById("description").innerHTML = data;
+      })
+      .catch(err => console.error("Error loading body.html:", err));  
+
+    fetch("cards2.html")
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById("cards2").innerHTML = data;
+      })
+      .catch(err => console.error("Error loading body.html:", err));   
+
+    fetch("contactform.html")
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById("contactform").innerHTML = data;
+      })
+      .catch(err => console.error("Error loading body.html:", err));
+
+    fetch("footer.html")
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById("footer").innerHTML = data;
+      })
+      .catch(err => console.error("Error loading footer.html:", err));
+
+
+  </script>
+</body>
+</html>
